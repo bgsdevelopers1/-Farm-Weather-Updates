@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: farm-weather-updates
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health.php
+    envVars:
+      - key: CLOUDFLARE_ACCOUNT_ID
+        value: 0dbcbea290a6e9dcba8f629175c05f58
+      - key: CLOUDFLARE_D1_DATABASE_ID
+        value: afb520ef-a4aa-43bb-8df5-b2e3f30e17f5
+      - key: CLOUDFLARE_D1_DATABASE_NAME
+        value: onlineshoppingmanagement
+      - key: CLOUDFLARE_API_TOKEN
+        sync: false
